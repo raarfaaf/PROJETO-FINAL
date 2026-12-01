@@ -1,0 +1,3 @@
+@for (filme of filmes(); track filme.id) {
+  <article><h1>{{ filme.title }}</h1><img class="poster" [src]="filme.poster" [alt]="filme.title"><p>Ano: {{ filme.year }}</p></article>
+}
